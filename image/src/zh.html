@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="梅立昀（Li Yun, Mei）— 國立臺灣大學地理環境資源學系碩士生，研究地理資訊系統、人流移動與災害應變。">
+  <title>梅立昀 Li Yun, Mei · 地理與 GIS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="zh-Hant" href="zh.html">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Internal CSS example for the assignment */
+    .site-title {
+      letter-spacing: 0.5px;
+    }
+    .hero-eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 28px;
+      height: 2px;
+      margin-right: 10px;
+      vertical-align: middle;
+      background: var(--blue-500);
+    }
+    .h1-en {
+      display: inline-block;
+      font-family: var(--serif);
+      font-size: .48em;
+      font-weight: 600;
+      color: var(--blue-600);
+      margin-left: 10px;
+      vertical-align: middle;
+      letter-spacing: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== 頁首 / 導覽列 ===== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="site-title">梅<span>立昀</span> <span class="zh" lang="en">Li Yun, Mei</span></a>
+      <nav class="site-nav" aria-label="主選單">
+        <a href="#about">關於我</a>
+        <a href="#experience">經歷</a>
+        <a href="#awards">榮譽</a>
+        <a href="#projects">作品</a>
+        <a href="#contact" class="nav-cta">聯絡我</a>
+        <a href="index.html" class="lang-switch" hreflang="en" lang="en" title="Switch to English">EN</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== 首頁主視覺 ===== -->
+    <section class="hero">
+      <!-- 背景：人口點密度＋移動流線（裝飾用） -->
+      <canvas class="flow-bg" data-density="hero" aria-hidden="true"></canvas>
+
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="hero-eyebrow">地理 · GIS · 災害研究</p>
+          <h1>梅立昀 <span class="h1-en" lang="en">Li Yun, Mei</span></h1>
+          <p class="hero-lead">
+            嗨，我是梅立昀，<strong>國立臺灣大學地理環境資源學系</strong>碩士生。我用空間資料理解城市如何流動，以及災害發生時人們如何應變。
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">看我的作品</a>
+            <a href="mailto:mei991204@gmail.com" class="btn btn-ghost">與我聯絡</a>
+          </div>
+          <ul class="hero-facts">
+            <li><span>學程</span>地理學碩士，2025 – 2027</li>
+            <li><span>研究重點</span>人流移動與地震</li>
+            <li><span>指導教授</span>莊昀叡 教授</li>
+          </ul>
+        </div>
+        <div class="hero-photo">
+          <img src="images/web/profile.jpg" alt="梅立昀在港邊夕陽下的照片">
+          <p class="coord-chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg>
+            25.017° N, 121.540° E · 臺大，臺北
+          </p>
+        </div>
+      </div>
+
+      <p class="map-legend" aria-hidden="true">
+        <span><i class="lg-dot"></i>人口</span>
+        <span><i class="lg-flow"></i>移動</span>
+      </p>
+    </section>
+
+    <!-- ===== 關於我 ===== -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">01 — 關於我</p>
+          <h2>人、地方與環境</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>我熱愛地理，喜歡探索人、地方與環境之間的關聯。</p>
+            <p>透過地理資訊系統與空間分析，我喜歡發掘都市生活中的模式，並理解人們如何因應災害。最近的研究關注 2024 年花蓮地震發生時，臺北的人口與大眾運輸如何變化。</p>
+            <p>研究之外，我喜歡旅行、賞鳥，從不同的角度體驗世界。</p>
+          </div>
+
+          <div class="card">
+            <h3>研究興趣</h3>
+            <ul class="tags">
+              <li>地理資訊系統（GIS）</li>
+              <li>空間分析</li>
+              <li>人流移動</li>
+              <li>災害應變</li>
+            </ul>
+            <h3>興趣</h3>
+            <ul class="tags tags-soft">
+              <li>閱讀</li>
+              <li>賞鳥</li>
+              <li>旅行</li>
+              <li>看動畫</li>
+            </ul>
+          </div>
+
+          <div id="education" class="card">
+            <h3>學歷</h3>
+            <ol class="edu-list">
+              <li>
+                <span class="edu-year">2025 – 2027</span>
+                <strong>碩士，地理環境資源學系</strong>
+                <span>國立臺灣大學</span>
+              </li>
+              <li>
+                <span class="edu-year">2021 – 2025</span>
+                <strong>學士，地理環境資源學系</strong>
+                <span>國立臺灣大學</span>
+              </li>
+              <li>
+                <span class="edu-year">高中</span>
+                <strong>臺中女中</strong>
+                <span>臺中，臺灣</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 經歷（捷運路線樣式） ===== -->
+    <section id="experience" class="section section-tint">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">02 — 經歷</p>
+          <h2>學術經歷</h2>
+          <p class="section-sub">每一年，都是路線上的一站。</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="tl-year"><span>2026</span></li>
+          <li class="tl-item">
+            <p class="tl-tag">海外計畫</p>
+            <h3>Taiwan Global Pathfinders Initiative</h3>
+            <p>Overseas Soaring：I-8-5 韌性城市（日本東京）</p>
+          </li>
+          <li class="tl-item">
+            <p class="tl-tag">研討會海報</p>
+            <h3>亞洲大洋洲地球科學學會年會（AOGS 2026）</h3>
+            <p lang="en">Data-Driven Urban Mobility Analysis for Digital Twin Applications: Public Transport and Population Behavior during 2024 Hualien Earthquake</p>
+            <p class="tl-meta"><strong>梅立昀</strong>、莊昀叡、Erick Mas</p>
+          </li>
+
+          <li class="tl-year"><span>2025</span></li>
+          <li class="tl-item">
+            <p class="tl-tag">研討會發表</p>
+            <h3>TGIS 2025</h3>
+            <p>地震情境下都市人口動態之探討——以 2024 年花蓮地震為例</p>
+            <p class="tl-meta"><strong>梅立昀</strong>、莊昀叡</p>
+          </li>
+
+          <li class="tl-year"><span>2024</span></li>
+          <li class="tl-item">
+            <p class="tl-tag">研究計畫</p>
+            <h3>科技部大專學生研究計畫</h3>
+            <p>應用手機信令資料推估都市人口之地震災害風險</p>
+            <p class="tl-meta">指導教授：莊昀叡</p>
+          </li>
+          <li class="tl-item">
+            <p class="tl-tag">學士論文</p>
+            <h3>學士論文</h3>
+            <p>都會區人口動態在地震中的應變行為——以 2024 年花蓮地震為例</p>
+            <p class="tl-meta">指導教授：莊昀叡</p>
+          </li>
+          <li class="tl-item">
+            <p class="tl-tag">海外研習</p>
+            <h3>教育部海外研習計畫</h3>
+            <p>參訪日本東北大學、名古屋大學與京都大學</p>
+            <p class="tl-meta">指導教授：莊昀叡</p>
+          </li>
+
+          <li class="tl-year"><span>2023</span></li>
+          <li class="tl-item">
+            <p class="tl-tag">撰稿</p>
+            <h3>中國地理學會會刊</h3>
+            <p>撰稿人，2022.09 – 2023.08 · <a href="https://blog.geogsoc.org.tw/" target="_blank" rel="noopener noreferrer">前往部落格 ↗</a></p>
+          </li>
+          <li class="tl-end" aria-hidden="true"><span>下一站：…</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 榮譽與獎項 ===== -->
+    <section id="awards" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">03 — 榮譽</p>
+          <h2>榮譽與獎項</h2>
+        </div>
+
+        <div class="award-grid">
+          <article class="award">
+            <span class="award-year">2025</span>
+            <h3>理學院院長獎</h3>
+            <p>國立臺灣大學</p>
+          </article>
+          <article class="award">
+            <span class="award-year">2025</span>
+            <h3>學士論文獎</h3>
+            <p>臺大地理環境資源學系</p>
+          </article>
+          <article class="award">
+            <span class="award-year">2023</span>
+            <h3>學業優異獎</h3>
+            <p>臺大地理環境資源學系</p>
+          </article>
+          <article class="award">
+            <span class="award-year">2021 – 2023</span>
+            <h3 lang="en">Fu Bell Scholarship</h3>
+            <p>國立臺灣大學</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 作品 ===== -->
+    <section id="projects" class="section section-tint">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">04 — 作品</p>
+          <h2>精選研究與作品</h2>
+          <p class="section-sub">課堂與個人作品集。點擊圖片可開啟原始高解析度版本。</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-featured">
+            <a href="images/Poster.png" target="_blank" rel="noopener noreferrer" class="project-img">
+              <img src="images/web/poster.jpg" alt="2024 花蓮地震都市移動研究海報" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-tag">研究 · AOGS 2026</p>
+              <h3>都市移動分析</h3>
+              <p>以 GIS 分析 2024 年花蓮地震期間臺北的大眾運輸與人口行為，並探討在數位孿生上的應用。</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="images/network.png" target="_blank" rel="noopener noreferrer" class="project-img">
+              <img src="images/web/network.jpg" alt="簡報封面：立法院議題社群分析" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-tag">小組作品</p>
+              <h3>社會網絡分析</h3>
+              <p>描繪臺灣立法院中以議題形成的社群。</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="images/RSE%20final%20presentation.png" target="_blank" rel="noopener noreferrer" class="project-img">
+              <img src="images/web/rse.jpg" alt="環境遙測期末報告封面" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-tag">遙測</p>
+              <h3>環境遙測</h3>
+              <p>以高光譜分析校園建築的磁磚。</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="images/map.png" target="_blank" rel="noopener noreferrer" class="project-img">
+              <img src="images/web/sensory-map.jpg" alt="臺北車站嗅覺與聽覺感官地圖" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-tag">小組作品</p>
+              <h3>感官地圖研究</h3>
+              <p>2023 臺北車站感官地圖：嗅覺與聽覺體驗的建構分析。</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="images/group.png" target="_blank" rel="noopener noreferrer" class="project-img">
+              <img src="images/web/uav.jpg" alt="無人機校園建物建模成果" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-tag">小組作品 · 無人機</p>
+              <h3>無人機建物建模</h3>
+              <p>以無人機攝影測量建立校園建物與周邊環境模型。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 聯絡 ===== -->
+    <section id="contact" class="contact">
+      <canvas class="flow-bg" data-density="contact" aria-hidden="true"></canvas>
+      <div class="wrap contact-inner">
+        <div>
+          <p class="kicker kicker-light">05 — 聯絡我</p>
+          <h2>一起聊聊地圖、移動與韌性城市。</h2>
+          <p>歡迎研究合作、交換計畫，或任何與 GIS 有關的交流。</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:mei991204@gmail.com" class="btn btn-light">✉ mei991204@gmail.com</a>
+          <a href="https://www.linkedin.com/in/li-yun-mei-101a08384" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 梅立昀 Li Yun, Mei</p>
+      <p>設計與程式：Meimei</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

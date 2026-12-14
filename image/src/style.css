@@ -75,6 +75,15 @@ p { margin: 0 0 1em; }
 .site-nav .nav-cta { background: var(--navy-900); color: var(--white); margin-left: 6px; }
 .site-nav .nav-cta:hover { background: var(--blue-700); color: var(--white); }
 
+.site-nav .lang-switch {
+  margin-left: 4px; padding: 6px 12px;
+  font-size: 13.5px; font-weight: 600; color: var(--blue-700);
+  border: 1.5px solid var(--blue-100);
+}
+.site-nav .lang-switch:hover { border-color: var(--blue-500); }
+html[lang="zh-Hant"] body { font-family: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; }
+html[lang="zh-Hant"] h1, html[lang="zh-Hant"] h2 { font-family: "Source Serif 4", "Noto Serif TC", serif; letter-spacing: .02em; }
+
 /* ---------- Buttons ---------- */
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
@@ -389,7 +398,7 @@ p { margin: 0 0 1em; }
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .site-title .zh { display: none; }
-  .site-nav a:not(.nav-cta) { display: none; }
+  .site-nav a:not(.nav-cta):not(.lang-switch) { display: none; }
   .hero { padding: 56px 0 80px; }
   .hero-grid { grid-template-columns: 1fr; gap: 48px; }
   .hero-photo { justify-self: center; max-width: 320px; order: -1; }
