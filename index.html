@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Li Yun, Mei (梅立昀) — Master's student in Geography at National Taiwan University, working on GIS, human mobility and disaster response.">
   <title>Li Yun, Mei (梅立昀) · Geography &amp; GIS</title>
-  <meta name="claude:search" content="Personal academic homepage of a geography master's student, in English. Blue theme with a flow-map hero of population dots and movement lines, a metro-line style experience timeline, awards cards and a project gallery. Portfolio, CV and personal website.">
+  <meta name="claude:search" content="Personal academic homepage of a geography master's student, in English. Blue theme with a flow-map hero, an experience timeline over an animated metro-map background, a horizontal awards line with a running train, and a project gallery with hover summaries. Portfolio, CV and personal website.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Noto+Serif+TC:wght@600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
@@ -142,7 +142,8 @@
     </section>
 
     <!-- ===== Experience (styled as a metro line) ===== -->
-    <section id="experience" class="section section-tint">
+    <section id="experience" class="section section-tint has-metro">
+      <canvas class="metro-bg" data-layout="tall" aria-hidden="true"></canvas>
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">02 — Experience</p>
@@ -151,59 +152,56 @@
         </div>
 
         <ol class="timeline">
+          <li class="tl-start" aria-hidden="true"><span>Next stop: …</span></li>
           <li class="tl-year"><span>2026</span></li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">Program</p>
             <h3>Taiwan Global Pathfinders Initiative</h3>
             <p>Overseas Soaring: I-8-5 Resilient Urban (Tokyo)</p>
           </li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">Conference poster</p>
             <h3>Asia Oceania Geosciences Society (AOGS) 2026</h3>
-            <p>Data-Driven Urban Mobility Analysis for Digital Twin Applications: Public Transport and Population Behavior during 2024 Hualien Earthquake</p>
+            <p><span lang="en">Data-Driven Urban Mobility Analysis for Digital Twin Applications: Public Transport and Population Behavior during the 2024 Hualien Earthquake</span></p>
             <p class="tl-meta"><strong>Li-Yun Mei</strong>, Ray Y. Chuang, Erick Mas</p>
           </li>
-
           <li class="tl-year"><span>2025</span></li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">Conference</p>
             <h3>TGIS 2025</h3>
-            <p lang="zh-Hant">地震情境下都市人口動態之探討——以 2024 年花蓮地震為例</p>
+            <p><span lang="zh-Hant">地震情境下都市人口動態之探討——以 2024 年花蓮地震為例</span></p>
             <p class="tl-meta"><strong>Li-Yun Mei</strong>, Ray Y. Chuang</p>
           </li>
-
           <li class="tl-year"><span>2024</span></li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">Fellowship</p>
             <h3>Research Fellowship, Ministry of Science and Technology</h3>
-            <p lang="zh-Hant">應用手機信令資料推估都市人口之地震災害風險</p>
+            <p><span lang="zh-Hant">應用手機信令資料推估都市人口之地震災害風險</span></p>
             <p class="tl-meta">Advisor: Ray Y. Chuang</p>
           </li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">Thesis</p>
             <h3>Bachelor's Thesis</h3>
-            <p lang="zh-Hant">都會區人口動態在地震中的應變行為——以 2024 年花蓮地震為例</p>
+            <p><span lang="zh-Hant">都會區人口動態在地震中的應變行為——以 2024 年花蓮地震為例</span></p>
             <p class="tl-meta">Advisor: Ray Y. Chuang</p>
           </li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">Study abroad</p>
             <h3>MOE Study Abroad Program</h3>
             <p>Visits to Tohoku University, Nagoya University and Kyoto University, Japan</p>
             <p class="tl-meta">Advisor: Ray Y. Chuang</p>
           </li>
-
           <li class="tl-year"><span>2023</span></li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">Writing</p>
             <h3>The Bulletin of the Geographical Society of China</h3>
             <p>Writer, Sep 2022 – Aug 2023 · <a href="https://blog.geogsoc.org.tw/" target="_blank" rel="noopener noreferrer">Visit the blog ↗</a></p>
           </li>
-          <li class="tl-end" aria-hidden="true"><span>Next stop: …</span></li>
         </ol>
       </div>
     </section>
 
-    <!-- ===== Honors & Awards ===== -->
+    <!-- ===== Honors &amp; Awards ===== -->
     <section id="awards" class="section">
       <div class="wrap">
         <div class="section-head">
@@ -211,27 +209,38 @@
           <h2>Honors &amp; awards</h2>
         </div>
 
-        <div class="award-grid">
-          <article class="award">
-            <span class="award-year">2025</span>
-            <h3>Dean's Award, College of Science</h3>
-            <p>National Taiwan University</p>
-          </article>
-          <article class="award">
-            <span class="award-year">2025</span>
-            <h3>Bachelor Thesis Award</h3>
-            <p>Department of Geography, NTU</p>
-          </article>
-          <article class="award">
-            <span class="award-year">2023</span>
-            <h3>Academic Excellence Award</h3>
-            <p>Department of Geography, NTU</p>
-          </article>
-          <article class="award">
-            <span class="award-year">2021 – 2023</span>
-            <h3>Fu Bell Scholarship</h3>
-            <p>National Taiwan University</p>
-          </article>
+        <div class="h-wrap">
+          <div class="h-track" aria-hidden="true"><div class="h-train"></div></div>
+          <ol class="h-timeline">
+          <li class="h-stop reveal">
+            <span class="h-year">2021 – 2023</span>
+            <div class="h-card">
+              <h3><span lang="en">Fu Bell Scholarship</span></h3>
+              <p>National Taiwan University</p>
+            </div>
+          </li>
+          <li class="h-stop reveal">
+            <span class="h-year">2023</span>
+            <div class="h-card">
+              <h3>Academic Excellence Award</h3>
+              <p>Department of Geography, NTU</p>
+            </div>
+          </li>
+          <li class="h-stop reveal">
+            <span class="h-year">2025</span>
+            <div class="h-card">
+              <h3>Bachelor Thesis Award</h3>
+              <p>Department of Geography, NTU</p>
+            </div>
+          </li>
+          <li class="h-stop reveal">
+            <span class="h-year">2025</span>
+            <div class="h-card">
+              <h3>Dean's Award, College of Science</h3>
+              <p>National Taiwan University</p>
+            </div>
+          </li>
+          </ol>
         </div>
       </div>
     </section>
@@ -242,62 +251,91 @@
         <div class="section-head">
           <p class="kicker">04 — Work</p>
           <h2>Selected projects &amp; works</h2>
-          <p class="section-sub">A collection of academic and personal projects. Click any image to open the full-resolution version.</p>
+          <p class="section-sub">Hover over a project (or tap it on a phone) for a short summary and links.</p>
         </div>
 
         <div class="project-grid">
-          <article class="project project-featured">
-            <a href="images/poster.png" target="_blank" rel="noopener noreferrer" class="project-img">
+          <article class="project project-featured reveal" tabindex="0">
+            <div class="project-img">
               <img src="images/web/poster.jpg" alt="Research poster on urban mobility during the 2024 Hualien earthquake" loading="lazy">
-            </a>
+              <span class="hover-hint">Hover for details</span>
+            </div>
             <div class="project-body">
-              <p class="project-tag">Research · AOGS 2026</p>
+              <p class="project-tag">Research · AOGS 2026 poster</p>
               <h3>Urban Mobility Analysis</h3>
-              <p>GIS-based analysis of public transport and population behaviour in Taipei during the 2024 Hualien earthquake, toward digital-twin applications.</p>
+              <p>Public transport and population behaviour in Taipei during the 2024 Hualien earthquake.</p>
+            </div>
+            <div class="project-overlay">
+              <p class="ov-label">Research · AOGS 2026 poster</p>
+              <h4>Abstract in brief</h4>
+              <ul class="ov-list">
+                <li>Combines mobile origin–destination data, mobile heat data, and metro and shared-bike records to trace how Taipei moved after the 2024 Hualien earthquake.</li>
+                <li>The main impact on morning mobility was a shift in timing and local congestion around metro stations: many commuters waited rather than switching to other modes.</li>
+                <li>Commuter volumes rose after the quake and took about 1.5 hours to return to their typical trend.</li>
+                <li>Next step: a cross-dataset framework that checks mobile-based indicators against transit flows for consistency and bias.</li>
+              </ul>
+              <p class="ov-meta">Li-Yun Mei, Ray Y. Chuang (NTU Geography), Erick Mas (IRIDeS, Tohoku University) · preliminary results</p>
+              <div class="ov-actions"><a class="ov-btn" href="images/poster.png" target="_blank" rel="noopener noreferrer">View poster ↗</a></div>
             </div>
           </article>
-
-          <article class="project">
-            <a href="images/network.png" target="_blank" rel="noopener noreferrer" class="project-img">
+          <article class="project  reveal" tabindex="0">
+            <div class="project-img">
               <img src="images/web/network.jpg" alt="Title slide: Mapping issue-based communities in Taiwan's legislature" loading="lazy">
-            </a>
+              <span class="hover-hint">Hover for details</span>
+            </div>
             <div class="project-body">
-              <p class="project-tag">Group work</p>
+              <p class="project-tag">Group work · Network analysis</p>
               <h3>Social Network Analysis</h3>
               <p>Mapping issue-based communities in Taiwan's Legislature.</p>
             </div>
+            <div class="project-overlay">
+              <p class="ov-label">Group work · Network analysis</p>
+              <h4>Mapping issue-based communities in Taiwan's Legislature</h4>
+              <p>Analyses legislators' speeches to find which lawmakers talk about the same policy issues, then maps them as issue-based communities in a network.</p>
+              <div class="ov-qr">
+                <svg class="qr" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QR code to the project website" shape-rendering="crispEdges"><rect width="35" height="35" fill="#fff"/><path d="M1,1h1v1h-1zM2,1h1v1h-1zM3,1h1v1h-1zM4,1h1v1h-1zM5,1h1v1h-1zM6,1h1v1h-1zM7,1h1v1h-1zM10,1h1v1h-1zM11,1h1v1h-1zM12,1h1v1h-1zM13,1h1v1h-1zM17,1h1v1h-1zM18,1h1v1h-1zM19,1h1v1h-1zM20,1h1v1h-1zM21,1h1v1h-1zM22,1h1v1h-1zM24,1h1v1h-1zM27,1h1v1h-1zM28,1h1v1h-1zM29,1h1v1h-1zM30,1h1v1h-1zM31,1h1v1h-1zM32,1h1v1h-1zM33,1h1v1h-1zM1,2h1v1h-1zM7,2h1v1h-1zM12,2h1v1h-1zM16,2h1v1h-1zM17,2h1v1h-1zM18,2h1v1h-1zM21,2h1v1h-1zM22,2h1v1h-1zM27,2h1v1h-1zM33,2h1v1h-1zM1,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM5,3h1v1h-1zM7,3h1v1h-1zM9,3h1v1h-1zM10,3h1v1h-1zM11,3h1v1h-1zM15,3h1v1h-1zM17,3h1v1h-1zM21,3h1v1h-1zM22,3h1v1h-1zM23,3h1v1h-1zM27,3h1v1h-1zM29,3h1v1h-1zM30,3h1v1h-1zM31,3h1v1h-1zM33,3h1v1h-1zM1,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM7,4h1v1h-1zM9,4h1v1h-1zM11,4h1v1h-1zM16,4h1v1h-1zM19,4h1v1h-1zM23,4h1v1h-1zM25,4h1v1h-1zM27,4h1v1h-1zM29,4h1v1h-1zM30,4h1v1h-1zM31,4h1v1h-1zM33,4h1v1h-1zM1,5h1v1h-1zM3,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM7,5h1v1h-1zM9,5h1v1h-1zM10,5h1v1h-1zM12,5h1v1h-1zM14,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM19,5h1v1h-1zM20,5h1v1h-1zM24,5h1v1h-1zM27,5h1v1h-1zM29,5h1v1h-1zM30,5h1v1h-1zM31,5h1v1h-1zM33,5h1v1h-1zM1,6h1v1h-1zM7,6h1v1h-1zM9,6h1v1h-1zM12,6h1v1h-1zM13,6h1v1h-1zM18,6h1v1h-1zM19,6h1v1h-1zM21,6h1v1h-1zM22,6h1v1h-1zM27,6h1v1h-1zM33,6h1v1h-1zM1,7h1v1h-1zM2,7h1v1h-1zM3,7h1v1h-1zM4,7h1v1h-1zM5,7h1v1h-1zM6,7h1v1h-1zM7,7h1v1h-1zM9,7h1v1h-1zM11,7h1v1h-1zM13,7h1v1h-1zM15,7h1v1h-1zM17,7h1v1h-1zM19,7h1v1h-1zM21,7h1v1h-1zM23,7h1v1h-1zM25,7h1v1h-1zM27,7h1v1h-1zM28,7h1v1h-1zM29,7h1v1h-1zM30,7h1v1h-1zM31,7h1v1h-1zM32,7h1v1h-1zM33,7h1v1h-1zM9,8h1v1h-1zM11,8h1v1h-1zM13,8h1v1h-1zM15,8h1v1h-1zM17,8h1v1h-1zM19,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM1,9h1v1h-1zM3,9h1v1h-1zM4,9h1v1h-1zM5,9h1v1h-1zM6,9h1v1h-1zM7,9h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM14,9h1v1h-1zM15,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM21,9h1v1h-1zM23,9h1v1h-1zM24,9h1v1h-1zM27,9h1v1h-1zM28,9h1v1h-1zM29,9h1v1h-1zM30,9h1v1h-1zM31,9h1v1h-1zM2,10h1v1h-1zM3,10h1v1h-1zM6,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM11,10h1v1h-1zM13,10h1v1h-1zM14,10h1v1h-1zM15,10h1v1h-1zM17,10h1v1h-1zM18,10h1v1h-1zM19,10h1v1h-1zM20,10h1v1h-1zM21,10h1v1h-1zM24,10h1v1h-1zM27,10h1v1h-1zM28,10h1v1h-1zM30,10h1v1h-1zM31,10h1v1h-1zM32,10h1v1h-1zM33,10h1v1h-1zM1,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM5,11h1v1h-1zM7,11h1v1h-1zM9,11h1v1h-1zM11,11h1v1h-1zM12,11h1v1h-1zM13,11h1v1h-1zM14,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM17,11h1v1h-1zM18,11h1v1h-1zM23,11h1v1h-1zM25,11h1v1h-1zM29,11h1v1h-1zM31,11h1v1h-1zM32,11h1v1h-1zM2,12h1v1h-1zM5,12h1v1h-1zM6,12h1v1h-1zM8,12h1v1h-1zM10,12h1v1h-1zM12,12h1v1h-1zM13,12h1v1h-1zM14,12h1v1h-1zM16,12h1v1h-1zM17,12h1v1h-1zM18,12h1v1h-1zM19,12h1v1h-1zM22,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM29,12h1v1h-1zM30,12h1v1h-1zM31,12h1v1h-1zM32,12h1v1h-1zM1,13h1v1h-1zM5,13h1v1h-1zM7,13h1v1h-1zM9,13h1v1h-1zM10,13h1v1h-1zM11,13h1v1h-1zM13,13h1v1h-1zM15,13h1v1h-1zM16,13h1v1h-1zM17,13h1v1h-1zM20,13h1v1h-1zM21,13h1v1h-1zM23,13h1v1h-1zM25,13h1v1h-1zM26,13h1v1h-1zM29,13h1v1h-1zM30,13h1v1h-1zM3,14h1v1h-1zM4,14h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM8,14h1v1h-1zM10,14h1v1h-1zM12,14h1v1h-1zM13,14h1v1h-1zM16,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM20,14h1v1h-1zM21,14h1v1h-1zM24,14h1v1h-1zM25,14h1v1h-1zM27,14h1v1h-1zM30,14h1v1h-1zM31,14h1v1h-1zM32,14h1v1h-1zM33,14h1v1h-1zM2,15h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM7,15h1v1h-1zM8,15h1v1h-1zM9,15h1v1h-1zM11,15h1v1h-1zM12,15h1v1h-1zM13,15h1v1h-1zM14,15h1v1h-1zM16,15h1v1h-1zM17,15h1v1h-1zM18,15h1v1h-1zM21,15h1v1h-1zM23,15h1v1h-1zM25,15h1v1h-1zM26,15h1v1h-1zM27,15h1v1h-1zM29,15h1v1h-1zM31,15h1v1h-1zM32,15h1v1h-1zM1,16h1v1h-1zM2,16h1v1h-1zM5,16h1v1h-1zM6,16h1v1h-1zM10,16h1v1h-1zM14,16h1v1h-1zM16,16h1v1h-1zM19,16h1v1h-1zM22,16h1v1h-1zM23,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM27,16h1v1h-1zM28,16h1v1h-1zM30,16h1v1h-1zM31,16h1v1h-1zM1,17h1v1h-1zM2,17h1v1h-1zM4,17h1v1h-1zM6,17h1v1h-1zM7,17h1v1h-1zM10,17h1v1h-1zM11,17h1v1h-1zM14,17h1v1h-1zM15,17h1v1h-1zM16,17h1v1h-1zM18,17h1v1h-1zM20,17h1v1h-1zM24,17h1v1h-1zM25,17h1v1h-1zM26,17h1v1h-1zM28,17h1v1h-1zM29,17h1v1h-1zM33,17h1v1h-1zM1,18h1v1h-1zM3,18h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM9,18h1v1h-1zM11,18h1v1h-1zM12,18h1v1h-1zM17,18h1v1h-1zM19,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM24,18h1v1h-1zM27,18h1v1h-1zM28,18h1v1h-1zM30,18h1v1h-1zM31,18h1v1h-1zM33,18h1v1h-1zM4,19h1v1h-1zM6,19h1v1h-1zM7,19h1v1h-1zM8,19h1v1h-1zM10,19h1v1h-1zM11,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM19,19h1v1h-1zM22,19h1v1h-1zM26,19h1v1h-1zM28,19h1v1h-1zM29,19h1v1h-1zM31,19h1v1h-1zM32,19h1v1h-1zM1,20h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM8,20h1v1h-1zM11,20h1v1h-1zM12,20h1v1h-1zM14,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM17,20h1v1h-1zM21,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM24,20h1v1h-1zM26,20h1v1h-1zM28,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM31,20h1v1h-1zM3,21h1v1h-1zM4,21h1v1h-1zM5,21h1v1h-1zM7,21h1v1h-1zM10,21h1v1h-1zM12,21h1v1h-1zM13,21h1v1h-1zM15,21h1v1h-1zM19,21h1v1h-1zM23,21h1v1h-1zM24,21h1v1h-1zM25,21h1v1h-1zM26,21h1v1h-1zM29,21h1v1h-1zM30,21h1v1h-1zM32,21h1v1h-1zM33,21h1v1h-1zM1,22h1v1h-1zM2,22h1v1h-1zM3,22h1v1h-1zM5,22h1v1h-1zM6,22h1v1h-1zM8,22h1v1h-1zM9,22h1v1h-1zM12,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM16,22h1v1h-1zM17,22h1v1h-1zM18,22h1v1h-1zM20,22h1v1h-1zM21,22h1v1h-1zM24,22h1v1h-1zM27,22h1v1h-1zM30,22h1v1h-1zM33,22h1v1h-1zM1,23h1v1h-1zM3,23h1v1h-1zM4,23h1v1h-1zM7,23h1v1h-1zM9,23h1v1h-1zM12,23h1v1h-1zM19,23h1v1h-1zM21,23h1v1h-1zM23,23h1v1h-1zM26,23h1v1h-1zM27,23h1v1h-1zM30,23h1v1h-1zM32,23h1v1h-1zM1,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM9,24h1v1h-1zM10,24h1v1h-1zM13,24h1v1h-1zM14,24h1v1h-1zM15,24h1v1h-1zM17,24h1v1h-1zM20,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM25,24h1v1h-1zM29,24h1v1h-1zM30,24h1v1h-1zM31,24h1v1h-1zM32,24h1v1h-1zM1,25h1v1h-1zM4,25h1v1h-1zM6,25h1v1h-1zM7,25h1v1h-1zM8,25h1v1h-1zM9,25h1v1h-1zM11,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM18,25h1v1h-1zM21,25h1v1h-1zM23,25h1v1h-1zM25,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM28,25h1v1h-1zM29,25h1v1h-1zM30,25h1v1h-1zM32,25h1v1h-1zM9,26h1v1h-1zM12,26h1v1h-1zM15,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM20,26h1v1h-1zM21,26h1v1h-1zM25,26h1v1h-1zM29,26h1v1h-1zM31,26h1v1h-1zM33,26h1v1h-1zM1,27h1v1h-1zM2,27h1v1h-1zM3,27h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM6,27h1v1h-1zM7,27h1v1h-1zM10,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM13,27h1v1h-1zM15,27h1v1h-1zM16,27h1v1h-1zM17,27h1v1h-1zM18,27h1v1h-1zM21,27h1v1h-1zM22,27h1v1h-1zM23,27h1v1h-1zM24,27h1v1h-1zM25,27h1v1h-1zM27,27h1v1h-1zM29,27h1v1h-1zM31,27h1v1h-1zM32,27h1v1h-1zM1,28h1v1h-1zM7,28h1v1h-1zM9,28h1v1h-1zM12,28h1v1h-1zM13,28h1v1h-1zM14,28h1v1h-1zM17,28h1v1h-1zM18,28h1v1h-1zM19,28h1v1h-1zM22,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM29,28h1v1h-1zM30,28h1v1h-1zM31,28h1v1h-1zM32,28h1v1h-1zM33,28h1v1h-1zM1,29h1v1h-1zM3,29h1v1h-1zM4,29h1v1h-1zM5,29h1v1h-1zM7,29h1v1h-1zM9,29h1v1h-1zM10,29h1v1h-1zM12,29h1v1h-1zM13,29h1v1h-1zM14,29h1v1h-1zM15,29h1v1h-1zM17,29h1v1h-1zM20,29h1v1h-1zM21,29h1v1h-1zM23,29h1v1h-1zM25,29h1v1h-1zM26,29h1v1h-1zM27,29h1v1h-1zM28,29h1v1h-1zM29,29h1v1h-1zM30,29h1v1h-1zM1,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM7,30h1v1h-1zM9,30h1v1h-1zM13,30h1v1h-1zM16,30h1v1h-1zM18,30h1v1h-1zM19,30h1v1h-1zM20,30h1v1h-1zM21,30h1v1h-1zM22,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM25,30h1v1h-1zM26,30h1v1h-1zM29,30h1v1h-1zM31,30h1v1h-1zM32,30h1v1h-1zM33,30h1v1h-1zM1,31h1v1h-1zM3,31h1v1h-1zM4,31h1v1h-1zM5,31h1v1h-1zM7,31h1v1h-1zM9,31h1v1h-1zM11,31h1v1h-1zM12,31h1v1h-1zM15,31h1v1h-1zM16,31h1v1h-1zM17,31h1v1h-1zM18,31h1v1h-1zM21,31h1v1h-1zM23,31h1v1h-1zM24,31h1v1h-1zM25,31h1v1h-1zM26,31h1v1h-1zM27,31h1v1h-1zM28,31h1v1h-1zM1,32h1v1h-1zM7,32h1v1h-1zM10,32h1v1h-1zM11,32h1v1h-1zM12,32h1v1h-1zM13,32h1v1h-1zM14,32h1v1h-1zM15,32h1v1h-1zM16,32h1v1h-1zM22,32h1v1h-1zM23,32h1v1h-1zM26,32h1v1h-1zM29,32h1v1h-1zM31,32h1v1h-1zM1,33h1v1h-1zM2,33h1v1h-1zM3,33h1v1h-1zM4,33h1v1h-1zM5,33h1v1h-1zM6,33h1v1h-1zM7,33h1v1h-1zM9,33h1v1h-1zM12,33h1v1h-1zM13,33h1v1h-1zM16,33h1v1h-1zM18,33h1v1h-1zM19,33h1v1h-1zM20,33h1v1h-1zM23,33h1v1h-1zM24,33h1v1h-1zM25,33h1v1h-1zM26,33h1v1h-1zM28,33h1v1h-1zM32,33h1v1h-1z" fill="#0b1f3a"/></svg>
+                <p>Scan to open the project site, or<br><a href="https://luobuho.github.io/legislator-speech-analysis/" target="_blank" rel="noopener noreferrer">luobuho.github.io/legislator-speech-analysis ↗</a></p>
+              </div>
+              <div class="ov-actions"><a class="ov-btn" href="https://luobuho.github.io/legislator-speech-analysis/" target="_blank" rel="noopener noreferrer">Project site ↗</a></div>
+            </div>
           </article>
-
-          <article class="project">
-            <a href="images/rse-final.png" target="_blank" rel="noopener noreferrer" class="project-img">
+          <article class="project  reveal" tabindex="0">
+            <div class="project-img">
               <img src="images/web/rse.jpg" alt="Environmental remote sensing final report cover" loading="lazy">
-            </a>
+              <span class="hover-hint">Hover for details</span>
+            </div>
             <div class="project-body">
-              <p class="project-tag">Remote sensing</p>
+              <p class="project-tag">Course project · Remote sensing</p>
               <h3>Environmental Remote Sensing</h3>
-              <p>Hyperspectral analysis of building tiles on campus.</p>
+              <p>Can hyperspectral data tell campus tiles apart by age and building?</p>
+            </div>
+            <div class="project-overlay">
+              <p class="ov-label">Course project · Remote sensing</p>
+              <h4>Thirteen-groove tiles on the NTU campus</h4>
+              <ul class="ov-list">
+                <li>Thirteen-groove tiles (<span lang="zh-Hant">十三溝面磚</span>), a Japanese-era facade tile, were used on NTU buildings until about 2000, yet are rarely studied.</li>
+                <li>Goal: tell the tiles apart by age and building from hyperspectral data, using first-derivative spectra (mean and std).</li>
+                <li>Result: age could not be separated, but newer tiles rose linearly at 350–650/700/800 nm then levelled off, and vertical tiles reflected more.</li>
+              </ul>
+              <p class="ov-meta">Possible reasons: weather, missing renovation records, method, tile properties.</p>
+              <div class="ov-actions"></div>
             </div>
           </article>
-
-          <article class="project">
-            <a href="images/sensory-map.png" target="_blank" rel="noopener noreferrer" class="project-img">
+          <article class="project project-wide reveal" tabindex="0">
+            <div class="project-img">
               <img src="images/web/sensory-map.jpg" alt="Sensory map of smell and sound at Taipei Main Station" loading="lazy">
-            </a>
-            <div class="project-body">
-              <p class="project-tag">Group work</p>
-              <h3>Sensory Map Research</h3>
-              <p>2023 Taipei Main Station sensory map: analysing smell and sound experiences.</p>
+              <span class="hover-hint">Hover for details</span>
             </div>
-          </article>
-
-          <article class="project">
-            <a href="images/uav.png" target="_blank" rel="noopener noreferrer" class="project-img">
-              <img src="images/web/uav.jpg" alt="UAV building modelling results on campus" loading="lazy">
-            </a>
             <div class="project-body">
-              <p class="project-tag">Group work · UAV</p>
-              <h3>Building Modelling through UAV</h3>
-              <p>Modelling buildings and the surrounding environment on campus with drone photogrammetry.</p>
+              <p class="project-tag">Group work · Qualitative GIS</p>
+              <h3>Sensory Map Research</h3>
+              <p>2023 Taipei Main Station sensory map: smell and sound experiences.</p>
+            </div>
+            <div class="project-overlay">
+              <p class="ov-label">Group work · Qualitative GIS</p>
+              <h4>Smell and sound at Taipei Main Station</h4>
+              <p>Each of the eight group members walked an everyday route through Taipei Main Station and recorded what they smelled and heard, from food courts and air conditioning to escalators and multilingual crowds. Their descriptions were mapped into a sensory map of how students experience the station.</p>
+              <div class="ov-actions"><a class="ov-btn" href="images/sensory-map.png" target="_blank" rel="noopener noreferrer">View map ↗</a></div>
             </div>
           </article>
         </div>
@@ -322,9 +360,23 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>© 2026 Li Yun, Mei (梅立昀)</p>
-      <p>Design &amp; code: Meimei</p>
+    <div class="wrap footer-grid">
+      <div>
+        <p class="f-name">Li Yun, Mei <span lang="zh-Hant">梅立昀</span></p>
+        <p>M.S. Student, Department of Geography<br>National Taiwan University, Taipei, Taiwan</p>
+      </div>
+      <div>
+        <p class="f-label">Contact</p>
+        <p><a href="mailto:mei991204@gmail.com">mei991204@gmail.com</a><br><a href="https://www.linkedin.com/in/li-yun-mei-101a08384" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></p>
+      </div>
+      <div>
+        <p class="f-label">This site</p>
+        <p><a href="#about">About</a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a><br><a href="zh.html" lang="zh-Hant" hreflang="zh-Hant">中文版</a></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Li Yun, Mei. All rights reserved.</p>
+      <p>Last updated December 2026</p>
     </div>
   </footer>
 

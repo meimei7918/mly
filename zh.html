@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="梅立昀（Li Yun, Mei）— 國立臺灣大學地理環境資源學系碩士生，研究地理資訊系統、人流移動與災害應變。">
   <title>梅立昀 Li Yun, Mei · 地理與 GIS</title>
-  <meta name="claude:search" content="Personal academic homepage of a geography master's student, in Traditional Chinese. Blue theme with a flow-map hero of population dots and movement lines, a metro-line style experience timeline, awards cards and a project gallery. Portfolio, CV and personal website.">
+  <meta name="claude:search" content="Personal academic homepage of a geography master's student, in Traditional Chinese. Blue theme with a flow-map hero, an experience timeline over an animated metro-map background, a horizontal awards line with a running train, and a project gallery with hover summaries. Portfolio, CV and personal website.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
@@ -151,7 +151,8 @@
     </section>
 
     <!-- ===== 經歷（捷運路線樣式） ===== -->
-    <section id="experience" class="section section-tint">
+    <section id="experience" class="section section-tint has-metro">
+      <canvas class="metro-bg" data-layout="tall" aria-hidden="true"></canvas>
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">02 — 經歷</p>
@@ -160,54 +161,51 @@
         </div>
 
         <ol class="timeline">
+          <li class="tl-start" aria-hidden="true"><span>下一站：…</span></li>
           <li class="tl-year"><span>2026</span></li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">海外計畫</p>
             <h3>Taiwan Global Pathfinders Initiative</h3>
             <p>Overseas Soaring：I-8-5 韌性城市（日本東京）</p>
           </li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">研討會海報</p>
             <h3>亞洲大洋洲地球科學學會年會（AOGS 2026）</h3>
-            <p lang="en">Data-Driven Urban Mobility Analysis for Digital Twin Applications: Public Transport and Population Behavior during 2024 Hualien Earthquake</p>
+            <p><span lang="en">Data-Driven Urban Mobility Analysis for Digital Twin Applications: Public Transport and Population Behavior during the 2024 Hualien Earthquake</span></p>
             <p class="tl-meta"><strong>梅立昀</strong>、莊昀叡、Erick Mas</p>
           </li>
-
           <li class="tl-year"><span>2025</span></li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">研討會發表</p>
             <h3>TGIS 2025</h3>
-            <p>地震情境下都市人口動態之探討——以 2024 年花蓮地震為例</p>
+            <p><span lang="zh-Hant">地震情境下都市人口動態之探討——以 2024 年花蓮地震為例</span></p>
             <p class="tl-meta"><strong>梅立昀</strong>、莊昀叡</p>
           </li>
-
           <li class="tl-year"><span>2024</span></li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">研究計畫</p>
             <h3>科技部大專學生研究計畫</h3>
-            <p>應用手機信令資料推估都市人口之地震災害風險</p>
+            <p><span lang="zh-Hant">應用手機信令資料推估都市人口之地震災害風險</span></p>
             <p class="tl-meta">指導教授：莊昀叡</p>
           </li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">學士論文</p>
             <h3>學士論文</h3>
-            <p>都會區人口動態在地震中的應變行為——以 2024 年花蓮地震為例</p>
+            <p><span lang="zh-Hant">都會區人口動態在地震中的應變行為——以 2024 年花蓮地震為例</span></p>
             <p class="tl-meta">指導教授：莊昀叡</p>
           </li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">海外研習</p>
             <h3>教育部海外研習計畫</h3>
             <p>參訪日本東北大學、名古屋大學與京都大學</p>
             <p class="tl-meta">指導教授：莊昀叡</p>
           </li>
-
           <li class="tl-year"><span>2023</span></li>
-          <li class="tl-item">
+          <li class="tl-item reveal">
             <p class="tl-tag">撰稿</p>
             <h3>中國地理學會會刊</h3>
             <p>撰稿人，2022.09 – 2023.08 · <a href="https://blog.geogsoc.org.tw/" target="_blank" rel="noopener noreferrer">前往部落格 ↗</a></p>
           </li>
-          <li class="tl-end" aria-hidden="true"><span>下一站：…</span></li>
         </ol>
       </div>
     </section>
@@ -220,27 +218,38 @@
           <h2>榮譽與獎項</h2>
         </div>
 
-        <div class="award-grid">
-          <article class="award">
-            <span class="award-year">2025</span>
-            <h3>理學院院長獎</h3>
-            <p>國立臺灣大學</p>
-          </article>
-          <article class="award">
-            <span class="award-year">2025</span>
-            <h3>學士論文獎</h3>
-            <p>臺大地理環境資源學系</p>
-          </article>
-          <article class="award">
-            <span class="award-year">2023</span>
-            <h3>學業優異獎</h3>
-            <p>臺大地理環境資源學系</p>
-          </article>
-          <article class="award">
-            <span class="award-year">2021 – 2023</span>
-            <h3 lang="en">Fu Bell Scholarship</h3>
-            <p>國立臺灣大學</p>
-          </article>
+        <div class="h-wrap">
+          <div class="h-track" aria-hidden="true"><div class="h-train"></div></div>
+          <ol class="h-timeline">
+          <li class="h-stop reveal">
+            <span class="h-year">2021 – 2023</span>
+            <div class="h-card">
+              <h3><span lang="en">Fu Bell Scholarship</span></h3>
+              <p>國立臺灣大學</p>
+            </div>
+          </li>
+          <li class="h-stop reveal">
+            <span class="h-year">2023</span>
+            <div class="h-card">
+              <h3>學業優異獎</h3>
+              <p>臺大地理環境資源學系</p>
+            </div>
+          </li>
+          <li class="h-stop reveal">
+            <span class="h-year">2025</span>
+            <div class="h-card">
+              <h3>學士論文獎</h3>
+              <p>臺大地理環境資源學系</p>
+            </div>
+          </li>
+          <li class="h-stop reveal">
+            <span class="h-year">2025</span>
+            <div class="h-card">
+              <h3>理學院院長獎</h3>
+              <p>國立臺灣大學</p>
+            </div>
+          </li>
+          </ol>
         </div>
       </div>
     </section>
@@ -251,62 +260,91 @@
         <div class="section-head">
           <p class="kicker">04 — 作品</p>
           <h2>精選研究與作品</h2>
-          <p class="section-sub">課堂與個人作品集。點擊圖片可開啟原始高解析度版本。</p>
+          <p class="section-sub">滑鼠移到作品上（手機上點一下）可以看到簡介與連結。</p>
         </div>
 
         <div class="project-grid">
-          <article class="project project-featured">
-            <a href="images/poster.png" target="_blank" rel="noopener noreferrer" class="project-img">
+          <article class="project project-featured reveal" tabindex="0">
+            <div class="project-img">
               <img src="images/web/poster.jpg" alt="2024 花蓮地震都市移動研究海報" loading="lazy">
-            </a>
+              <span class="hover-hint">滑過看介紹</span>
+            </div>
             <div class="project-body">
-              <p class="project-tag">研究 · AOGS 2026</p>
+              <p class="project-tag">研究 · AOGS 2026 海報</p>
               <h3>都市移動分析</h3>
-              <p>以 GIS 分析 2024 年花蓮地震期間臺北的大眾運輸與人口行為，並探討在數位孿生上的應用。</p>
+              <p>2024 年花蓮地震期間，臺北的大眾運輸與人口行為。</p>
+            </div>
+            <div class="project-overlay">
+              <p class="ov-label">研究 · AOGS 2026 海報</p>
+              <h4>摘要重點</h4>
+              <ul class="ov-list">
+                <li>整合手機旅次起訖（OD）資料、手機熱點資料，以及捷運與公共自行車紀錄，追蹤 2024 年花蓮地震後臺北的移動變化。</li>
+                <li>地震對早晨通勤的主要影響是時間上的延遲，以及捷運站周邊的局部壅塞：許多通勤者選擇等待，而不是立刻改搭其他運具。</li>
+                <li>地震後通勤量上升，約 1.5 小時後才回到平常的趨勢。</li>
+                <li>下一步：建立跨資料比對框架，檢驗手機移動指標與運輸流量之間的一致性與偏差。</li>
+              </ul>
+              <p class="ov-meta">梅立昀、莊昀叡（臺大地理系）、Erick Mas（日本東北大學災害科學國際研究所）· 初步成果</p>
+              <div class="ov-actions"><a class="ov-btn" href="images/poster.png" target="_blank" rel="noopener noreferrer">查看海報 ↗</a></div>
             </div>
           </article>
-
-          <article class="project">
-            <a href="images/network.png" target="_blank" rel="noopener noreferrer" class="project-img">
+          <article class="project  reveal" tabindex="0">
+            <div class="project-img">
               <img src="images/web/network.jpg" alt="簡報封面：立法院議題社群分析" loading="lazy">
-            </a>
+              <span class="hover-hint">滑過看介紹</span>
+            </div>
             <div class="project-body">
-              <p class="project-tag">小組作品</p>
+              <p class="project-tag">小組作品 · 網絡分析</p>
               <h3>社會網絡分析</h3>
               <p>描繪臺灣立法院中以議題形成的社群。</p>
             </div>
-          </article>
-
-          <article class="project">
-            <a href="images/rse-final.png" target="_blank" rel="noopener noreferrer" class="project-img">
-              <img src="images/web/rse.jpg" alt="環境遙測期末報告封面" loading="lazy">
-            </a>
-            <div class="project-body">
-              <p class="project-tag">遙測</p>
-              <h3>環境遙測</h3>
-              <p>以高光譜分析校園建築的磁磚。</p>
+            <div class="project-overlay">
+              <p class="ov-label">小組作品 · 網絡分析</p>
+              <h4>立法院議題社群分析</h4>
+              <p>分析立法委員的質詢發言，找出關注相同政策議題的委員，並以網絡圖呈現以議題形成的社群。</p>
+              <div class="ov-qr">
+                <svg class="qr" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QR code to the project website" shape-rendering="crispEdges"><rect width="35" height="35" fill="#fff"/><path d="M1,1h1v1h-1zM2,1h1v1h-1zM3,1h1v1h-1zM4,1h1v1h-1zM5,1h1v1h-1zM6,1h1v1h-1zM7,1h1v1h-1zM10,1h1v1h-1zM11,1h1v1h-1zM12,1h1v1h-1zM13,1h1v1h-1zM17,1h1v1h-1zM18,1h1v1h-1zM19,1h1v1h-1zM20,1h1v1h-1zM21,1h1v1h-1zM22,1h1v1h-1zM24,1h1v1h-1zM27,1h1v1h-1zM28,1h1v1h-1zM29,1h1v1h-1zM30,1h1v1h-1zM31,1h1v1h-1zM32,1h1v1h-1zM33,1h1v1h-1zM1,2h1v1h-1zM7,2h1v1h-1zM12,2h1v1h-1zM16,2h1v1h-1zM17,2h1v1h-1zM18,2h1v1h-1zM21,2h1v1h-1zM22,2h1v1h-1zM27,2h1v1h-1zM33,2h1v1h-1zM1,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM5,3h1v1h-1zM7,3h1v1h-1zM9,3h1v1h-1zM10,3h1v1h-1zM11,3h1v1h-1zM15,3h1v1h-1zM17,3h1v1h-1zM21,3h1v1h-1zM22,3h1v1h-1zM23,3h1v1h-1zM27,3h1v1h-1zM29,3h1v1h-1zM30,3h1v1h-1zM31,3h1v1h-1zM33,3h1v1h-1zM1,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM7,4h1v1h-1zM9,4h1v1h-1zM11,4h1v1h-1zM16,4h1v1h-1zM19,4h1v1h-1zM23,4h1v1h-1zM25,4h1v1h-1zM27,4h1v1h-1zM29,4h1v1h-1zM30,4h1v1h-1zM31,4h1v1h-1zM33,4h1v1h-1zM1,5h1v1h-1zM3,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM7,5h1v1h-1zM9,5h1v1h-1zM10,5h1v1h-1zM12,5h1v1h-1zM14,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM19,5h1v1h-1zM20,5h1v1h-1zM24,5h1v1h-1zM27,5h1v1h-1zM29,5h1v1h-1zM30,5h1v1h-1zM31,5h1v1h-1zM33,5h1v1h-1zM1,6h1v1h-1zM7,6h1v1h-1zM9,6h1v1h-1zM12,6h1v1h-1zM13,6h1v1h-1zM18,6h1v1h-1zM19,6h1v1h-1zM21,6h1v1h-1zM22,6h1v1h-1zM27,6h1v1h-1zM33,6h1v1h-1zM1,7h1v1h-1zM2,7h1v1h-1zM3,7h1v1h-1zM4,7h1v1h-1zM5,7h1v1h-1zM6,7h1v1h-1zM7,7h1v1h-1zM9,7h1v1h-1zM11,7h1v1h-1zM13,7h1v1h-1zM15,7h1v1h-1zM17,7h1v1h-1zM19,7h1v1h-1zM21,7h1v1h-1zM23,7h1v1h-1zM25,7h1v1h-1zM27,7h1v1h-1zM28,7h1v1h-1zM29,7h1v1h-1zM30,7h1v1h-1zM31,7h1v1h-1zM32,7h1v1h-1zM33,7h1v1h-1zM9,8h1v1h-1zM11,8h1v1h-1zM13,8h1v1h-1zM15,8h1v1h-1zM17,8h1v1h-1zM19,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM1,9h1v1h-1zM3,9h1v1h-1zM4,9h1v1h-1zM5,9h1v1h-1zM6,9h1v1h-1zM7,9h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM14,9h1v1h-1zM15,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM21,9h1v1h-1zM23,9h1v1h-1zM24,9h1v1h-1zM27,9h1v1h-1zM28,9h1v1h-1zM29,9h1v1h-1zM30,9h1v1h-1zM31,9h1v1h-1zM2,10h1v1h-1zM3,10h1v1h-1zM6,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM11,10h1v1h-1zM13,10h1v1h-1zM14,10h1v1h-1zM15,10h1v1h-1zM17,10h1v1h-1zM18,10h1v1h-1zM19,10h1v1h-1zM20,10h1v1h-1zM21,10h1v1h-1zM24,10h1v1h-1zM27,10h1v1h-1zM28,10h1v1h-1zM30,10h1v1h-1zM31,10h1v1h-1zM32,10h1v1h-1zM33,10h1v1h-1zM1,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM5,11h1v1h-1zM7,11h1v1h-1zM9,11h1v1h-1zM11,11h1v1h-1zM12,11h1v1h-1zM13,11h1v1h-1zM14,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM17,11h1v1h-1zM18,11h1v1h-1zM23,11h1v1h-1zM25,11h1v1h-1zM29,11h1v1h-1zM31,11h1v1h-1zM32,11h1v1h-1zM2,12h1v1h-1zM5,12h1v1h-1zM6,12h1v1h-1zM8,12h1v1h-1zM10,12h1v1h-1zM12,12h1v1h-1zM13,12h1v1h-1zM14,12h1v1h-1zM16,12h1v1h-1zM17,12h1v1h-1zM18,12h1v1h-1zM19,12h1v1h-1zM22,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM29,12h1v1h-1zM30,12h1v1h-1zM31,12h1v1h-1zM32,12h1v1h-1zM1,13h1v1h-1zM5,13h1v1h-1zM7,13h1v1h-1zM9,13h1v1h-1zM10,13h1v1h-1zM11,13h1v1h-1zM13,13h1v1h-1zM15,13h1v1h-1zM16,13h1v1h-1zM17,13h1v1h-1zM20,13h1v1h-1zM21,13h1v1h-1zM23,13h1v1h-1zM25,13h1v1h-1zM26,13h1v1h-1zM29,13h1v1h-1zM30,13h1v1h-1zM3,14h1v1h-1zM4,14h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM8,14h1v1h-1zM10,14h1v1h-1zM12,14h1v1h-1zM13,14h1v1h-1zM16,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM20,14h1v1h-1zM21,14h1v1h-1zM24,14h1v1h-1zM25,14h1v1h-1zM27,14h1v1h-1zM30,14h1v1h-1zM31,14h1v1h-1zM32,14h1v1h-1zM33,14h1v1h-1zM2,15h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM7,15h1v1h-1zM8,15h1v1h-1zM9,15h1v1h-1zM11,15h1v1h-1zM12,15h1v1h-1zM13,15h1v1h-1zM14,15h1v1h-1zM16,15h1v1h-1zM17,15h1v1h-1zM18,15h1v1h-1zM21,15h1v1h-1zM23,15h1v1h-1zM25,15h1v1h-1zM26,15h1v1h-1zM27,15h1v1h-1zM29,15h1v1h-1zM31,15h1v1h-1zM32,15h1v1h-1zM1,16h1v1h-1zM2,16h1v1h-1zM5,16h1v1h-1zM6,16h1v1h-1zM10,16h1v1h-1zM14,16h1v1h-1zM16,16h1v1h-1zM19,16h1v1h-1zM22,16h1v1h-1zM23,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM27,16h1v1h-1zM28,16h1v1h-1zM30,16h1v1h-1zM31,16h1v1h-1zM1,17h1v1h-1zM2,17h1v1h-1zM4,17h1v1h-1zM6,17h1v1h-1zM7,17h1v1h-1zM10,17h1v1h-1zM11,17h1v1h-1zM14,17h1v1h-1zM15,17h1v1h-1zM16,17h1v1h-1zM18,17h1v1h-1zM20,17h1v1h-1zM24,17h1v1h-1zM25,17h1v1h-1zM26,17h1v1h-1zM28,17h1v1h-1zM29,17h1v1h-1zM33,17h1v1h-1zM1,18h1v1h-1zM3,18h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM9,18h1v1h-1zM11,18h1v1h-1zM12,18h1v1h-1zM17,18h1v1h-1zM19,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM24,18h1v1h-1zM27,18h1v1h-1zM28,18h1v1h-1zM30,18h1v1h-1zM31,18h1v1h-1zM33,18h1v1h-1zM4,19h1v1h-1zM6,19h1v1h-1zM7,19h1v1h-1zM8,19h1v1h-1zM10,19h1v1h-1zM11,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM19,19h1v1h-1zM22,19h1v1h-1zM26,19h1v1h-1zM28,19h1v1h-1zM29,19h1v1h-1zM31,19h1v1h-1zM32,19h1v1h-1zM1,20h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM8,20h1v1h-1zM11,20h1v1h-1zM12,20h1v1h-1zM14,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM17,20h1v1h-1zM21,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM24,20h1v1h-1zM26,20h1v1h-1zM28,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM31,20h1v1h-1zM3,21h1v1h-1zM4,21h1v1h-1zM5,21h1v1h-1zM7,21h1v1h-1zM10,21h1v1h-1zM12,21h1v1h-1zM13,21h1v1h-1zM15,21h1v1h-1zM19,21h1v1h-1zM23,21h1v1h-1zM24,21h1v1h-1zM25,21h1v1h-1zM26,21h1v1h-1zM29,21h1v1h-1zM30,21h1v1h-1zM32,21h1v1h-1zM33,21h1v1h-1zM1,22h1v1h-1zM2,22h1v1h-1zM3,22h1v1h-1zM5,22h1v1h-1zM6,22h1v1h-1zM8,22h1v1h-1zM9,22h1v1h-1zM12,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM16,22h1v1h-1zM17,22h1v1h-1zM18,22h1v1h-1zM20,22h1v1h-1zM21,22h1v1h-1zM24,22h1v1h-1zM27,22h1v1h-1zM30,22h1v1h-1zM33,22h1v1h-1zM1,23h1v1h-1zM3,23h1v1h-1zM4,23h1v1h-1zM7,23h1v1h-1zM9,23h1v1h-1zM12,23h1v1h-1zM19,23h1v1h-1zM21,23h1v1h-1zM23,23h1v1h-1zM26,23h1v1h-1zM27,23h1v1h-1zM30,23h1v1h-1zM32,23h1v1h-1zM1,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM9,24h1v1h-1zM10,24h1v1h-1zM13,24h1v1h-1zM14,24h1v1h-1zM15,24h1v1h-1zM17,24h1v1h-1zM20,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM25,24h1v1h-1zM29,24h1v1h-1zM30,24h1v1h-1zM31,24h1v1h-1zM32,24h1v1h-1zM1,25h1v1h-1zM4,25h1v1h-1zM6,25h1v1h-1zM7,25h1v1h-1zM8,25h1v1h-1zM9,25h1v1h-1zM11,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM18,25h1v1h-1zM21,25h1v1h-1zM23,25h1v1h-1zM25,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM28,25h1v1h-1zM29,25h1v1h-1zM30,25h1v1h-1zM32,25h1v1h-1zM9,26h1v1h-1zM12,26h1v1h-1zM15,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM20,26h1v1h-1zM21,26h1v1h-1zM25,26h1v1h-1zM29,26h1v1h-1zM31,26h1v1h-1zM33,26h1v1h-1zM1,27h1v1h-1zM2,27h1v1h-1zM3,27h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM6,27h1v1h-1zM7,27h1v1h-1zM10,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM13,27h1v1h-1zM15,27h1v1h-1zM16,27h1v1h-1zM17,27h1v1h-1zM18,27h1v1h-1zM21,27h1v1h-1zM22,27h1v1h-1zM23,27h1v1h-1zM24,27h1v1h-1zM25,27h1v1h-1zM27,27h1v1h-1zM29,27h1v1h-1zM31,27h1v1h-1zM32,27h1v1h-1zM1,28h1v1h-1zM7,28h1v1h-1zM9,28h1v1h-1zM12,28h1v1h-1zM13,28h1v1h-1zM14,28h1v1h-1zM17,28h1v1h-1zM18,28h1v1h-1zM19,28h1v1h-1zM22,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM29,28h1v1h-1zM30,28h1v1h-1zM31,28h1v1h-1zM32,28h1v1h-1zM33,28h1v1h-1zM1,29h1v1h-1zM3,29h1v1h-1zM4,29h1v1h-1zM5,29h1v1h-1zM7,29h1v1h-1zM9,29h1v1h-1zM10,29h1v1h-1zM12,29h1v1h-1zM13,29h1v1h-1zM14,29h1v1h-1zM15,29h1v1h-1zM17,29h1v1h-1zM20,29h1v1h-1zM21,29h1v1h-1zM23,29h1v1h-1zM25,29h1v1h-1zM26,29h1v1h-1zM27,29h1v1h-1zM28,29h1v1h-1zM29,29h1v1h-1zM30,29h1v1h-1zM1,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM7,30h1v1h-1zM9,30h1v1h-1zM13,30h1v1h-1zM16,30h1v1h-1zM18,30h1v1h-1zM19,30h1v1h-1zM20,30h1v1h-1zM21,30h1v1h-1zM22,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM25,30h1v1h-1zM26,30h1v1h-1zM29,30h1v1h-1zM31,30h1v1h-1zM32,30h1v1h-1zM33,30h1v1h-1zM1,31h1v1h-1zM3,31h1v1h-1zM4,31h1v1h-1zM5,31h1v1h-1zM7,31h1v1h-1zM9,31h1v1h-1zM11,31h1v1h-1zM12,31h1v1h-1zM15,31h1v1h-1zM16,31h1v1h-1zM17,31h1v1h-1zM18,31h1v1h-1zM21,31h1v1h-1zM23,31h1v1h-1zM24,31h1v1h-1zM25,31h1v1h-1zM26,31h1v1h-1zM27,31h1v1h-1zM28,31h1v1h-1zM1,32h1v1h-1zM7,32h1v1h-1zM10,32h1v1h-1zM11,32h1v1h-1zM12,32h1v1h-1zM13,32h1v1h-1zM14,32h1v1h-1zM15,32h1v1h-1zM16,32h1v1h-1zM22,32h1v1h-1zM23,32h1v1h-1zM26,32h1v1h-1zM29,32h1v1h-1zM31,32h1v1h-1zM1,33h1v1h-1zM2,33h1v1h-1zM3,33h1v1h-1zM4,33h1v1h-1zM5,33h1v1h-1zM6,33h1v1h-1zM7,33h1v1h-1zM9,33h1v1h-1zM12,33h1v1h-1zM13,33h1v1h-1zM16,33h1v1h-1zM18,33h1v1h-1zM19,33h1v1h-1zM20,33h1v1h-1zM23,33h1v1h-1zM24,33h1v1h-1zM25,33h1v1h-1zM26,33h1v1h-1zM28,33h1v1h-1zM32,33h1v1h-1z" fill="#0b1f3a"/></svg>
+                <p>掃描 QR code 開啟專題網站，或<br><a href="https://luobuho.github.io/legislator-speech-analysis/" target="_blank" rel="noopener noreferrer">luobuho.github.io/legislator-speech-analysis ↗</a></p>
+              </div>
+              <div class="ov-actions"><a class="ov-btn" href="https://luobuho.github.io/legislator-speech-analysis/" target="_blank" rel="noopener noreferrer">專題網站 ↗</a></div>
             </div>
           </article>
-
-          <article class="project">
-            <a href="images/sensory-map.png" target="_blank" rel="noopener noreferrer" class="project-img">
-              <img src="images/web/sensory-map.jpg" alt="臺北車站嗅覺與聽覺感官地圖" loading="lazy">
-            </a>
+          <article class="project  reveal" tabindex="0">
+            <div class="project-img">
+              <img src="images/web/rse.jpg" alt="環境遙測期末報告封面" loading="lazy">
+              <span class="hover-hint">滑過看介紹</span>
+            </div>
             <div class="project-body">
-              <p class="project-tag">小組作品</p>
+              <p class="project-tag">課堂作品 · 遙測</p>
+              <h3>環境遙測</h3>
+              <p>高光譜資料能分辨校園面磚的年代與地點嗎？</p>
+            </div>
+            <div class="project-overlay">
+              <p class="ov-label">課堂作品 · 遙測</p>
+              <h4>臺大校園的十三溝面磚</h4>
+              <ul class="ov-list">
+                <li>十三溝面磚是日治時期常見的外牆磁磚，臺大總圖、文學院等建築直到 2000 年仍在使用，但相關研究很少。</li>
+                <li>目的：用高光譜資料辨識面磚的年代與地點差異，以一階導數光譜的平均值與標準差範圍比較。</li>
+                <li>結果：無法區分年代，但較新的面磚在 350–650/700/800 nm 呈線性上升後趨平，直向磁磚的反射率也較高。</li>
+              </ul>
+              <p class="ov-meta">可能原因：氣象條件、缺乏整修年代資料、分析方法，以及材質、顏色、厚度。</p>
+              <div class="ov-actions"></div>
+            </div>
+          </article>
+          <article class="project project-wide reveal" tabindex="0">
+            <div class="project-img">
+              <img src="images/web/sensory-map.jpg" alt="臺北車站嗅覺與聽覺感官地圖" loading="lazy">
+              <span class="hover-hint">滑過看介紹</span>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">小組作品 · 質性 GIS</p>
               <h3>感官地圖研究</h3>
               <p>2023 臺北車站感官地圖：嗅覺與聽覺體驗的建構分析。</p>
             </div>
-          </article>
-
-          <article class="project">
-            <a href="images/uav.png" target="_blank" rel="noopener noreferrer" class="project-img">
-              <img src="images/web/uav.jpg" alt="無人機校園建物建模成果" loading="lazy">
-            </a>
-            <div class="project-body">
-              <p class="project-tag">小組作品 · 無人機</p>
-              <h3>無人機建物建模</h3>
-              <p>以無人機攝影測量建立校園建物與周邊環境模型。</p>
+            <div class="project-overlay">
+              <p class="ov-label">小組作品 · 質性 GIS</p>
+              <h4>臺北車站的氣味與聲音</h4>
+              <p>八位組員各自走一條平常經過臺北車站的路線，記錄沿途的氣味與聲音：美食街、冷氣、手扶梯、多語言的人潮。再把這些描述整理成一張感官地圖，呈現學生眼中的臺北車站。</p>
+              <div class="ov-actions"><a class="ov-btn" href="images/sensory-map.png" target="_blank" rel="noopener noreferrer">查看地圖 ↗</a></div>
             </div>
           </article>
         </div>
@@ -331,9 +369,23 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>© 2026 梅立昀 Li Yun, Mei</p>
-      <p>設計與程式：Meimei</p>
+    <div class="wrap footer-grid">
+      <div>
+        <p class="f-name">梅立昀 <span lang="en">Li Yun, Mei</span></p>
+        <p>國立臺灣大學地理環境資源學系 碩士生<br>臺灣・臺北</p>
+      </div>
+      <div>
+        <p class="f-label">聯絡</p>
+        <p><a href="mailto:mei991204@gmail.com">mei991204@gmail.com</a><br><a href="https://www.linkedin.com/in/li-yun-mei-101a08384" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></p>
+      </div>
+      <div>
+        <p class="f-label">本站</p>
+        <p><a href="#about">關於我</a> · <a href="#experience">經歷</a> · <a href="#projects">作品</a><br><a href="index.html" lang="en" hreflang="en">English version</a></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 梅立昀 版權所有</p>
+      <p>最後更新：2026 年 12 月</p>
     </div>
   </footer>
 
