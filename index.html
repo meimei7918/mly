@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Li Yun, Mei (梅立昀) — Master's student in Geography at National Taiwan University, working on GIS, human mobility and disaster response.">
+  <title>Li Yun, Mei (梅立昀) · Geography &amp; GIS</title>
+  <meta name="claude:search" content="Personal academic homepage of a geography master's student, in English. Blue theme with a flow-map hero of population dots and movement lines, a metro-line style experience timeline, awards cards and a project gallery. Portfolio, CV and personal website.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Noto+Serif+TC:wght@600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="zh-Hant" href="zh.html">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Internal CSS example for the assignment */
+    .site-title {
+      letter-spacing: 0.5px;
+    }
+    .hero-eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 28px;
+      height: 2px;
+      margin-right: 10px;
+      vertical-align: middle;
+      background: var(--blue-500);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header / navigation ===== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="site-title">Li Yun, <span>Mei</span> <span class="zh" lang="zh-Hant">梅立昀</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#awards">Awards</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="zh.html" class="lang-switch" hreflang="zh-Hant" lang="zh-Hant" title="切換至中文">中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <!-- background: population dots + mobility flow lines (decorative) -->
+      <canvas class="flow-bg" data-density="hero" aria-hidden="true"></canvas>
+
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Geography · GIS · Disaster Research</p>
+          <h1>Li Yun, Mei <span class="h1-zh" lang="zh-Hant">梅立昀</span></h1>
+          <p class="hero-lead">
+            Hi, I'm Meimei, a master's student in Geography at <strong>National Taiwan University</strong>.
+            I use spatial data to understand how cities move, and how people respond when disasters strike.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View my work</a>
+            <a href="mailto:mei991204@gmail.com" class="btn btn-ghost">Get in touch</a>
+          </div>
+          <ul class="hero-facts">
+            <li><span>Program</span>M.S. Geography, 2025 – 2027</li>
+            <li><span>Focus</span>Human mobility &amp; earthquakes</li>
+            <li><span>Advisor</span>Prof. Ray Y. Chuang</li>
+          </ul>
+        </div>
+        <div class="hero-photo">
+          <img src="images/web/profile.jpg" alt="Portrait of Li Yun, Mei by the harbour at sunset">
+          <p class="coord-chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg>
+            25.017° N, 121.540° E · NTU, Taipei
+          </p>
+        </div>
+      </div>
+
+      <p class="map-legend" aria-hidden="true">
+        <span><i class="lg-dot"></i>population</span>
+        <span><i class="lg-flow"></i>movement</span>
+      </p>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">01 — About</p>
+          <h2>People, places &amp; the environment</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I'm passionate about geography and exploring the connections between people, places, and the environment.</p>
+            <p>Through GIS and spatial analysis, I enjoy discovering patterns in urban life and understanding how people respond to disasters. Most recently, I've studied how Taipei's population and public transport reacted to the 2024 Hualien earthquake.</p>
+            <p>Outside of research, I love traveling, birdwatching, and experiencing the world from different perspectives.</p>
+          </div>
+
+          <div class="card">
+            <h3>Research Interests</h3>
+            <ul class="tags">
+              <li>GIS</li>
+              <li>Geospatial Analysis</li>
+              <li>Human Mobility</li>
+              <li>Disaster Response</li>
+            </ul>
+            <h3>Hobbies</h3>
+            <ul class="tags tags-soft">
+              <li>Reading</li>
+              <li>Bird Watching</li>
+              <li>Traveling</li>
+              <li>Watching Anime</li>
+            </ul>
+          </div>
+
+          <div id="education" class="card">
+            <h3>Education</h3>
+            <ol class="edu-list">
+              <li>
+                <span class="edu-year">2025 – 2027</span>
+                <strong>M.S., Geography</strong>
+                <span>National Taiwan University</span>
+              </li>
+              <li>
+                <span class="edu-year">2021 – 2025</span>
+                <strong>B.S., Geography</strong>
+                <span>National Taiwan University</span>
+              </li>
+              <li>
+                <span class="edu-year">High school</span>
+                <strong>Taichung Girls' Senior High School</strong>
+                <span>Taichung, Taiwan</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience (styled as a metro line) ===== -->
+    <section id="experience" class="section section-tint">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">02 — Experience</p>
+          <h2>Academic experience</h2>
+          <p class="section-sub">Each year is a stop on the line.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="tl-year"><span>2026</span></li>
+          <li class="tl-item">
+            <p class="tl-tag">Program</p>
+            <h3>Taiwan Global Pathfinders Initiative</h3>
+            <p>Overseas Soaring: I-8-5 Resilient Urban (Tokyo)</p>
+          </li>
+          <li class="tl-item">
+            <p class="tl-tag">Conference poster</p>
+            <h3>Asia Oceania Geosciences Society (AOGS) 2026</h3>
+            <p>Data-Driven Urban Mobility Analysis for Digital Twin Applications: Public Transport and Population Behavior during 2024 Hualien Earthquake</p>
+            <p class="tl-meta"><strong>Li-Yun Mei</strong>, Ray Y. Chuang, Erick Mas</p>
+          </li>
+
+          <li class="tl-year"><span>2025</span></li>
+          <li class="tl-item">
+            <p class="tl-tag">Conference</p>
+            <h3>TGIS 2025</h3>
+            <p lang="zh-Hant">地震情境下都市人口動態之探討——以 2024 年花蓮地震為例</p>
+            <p class="tl-meta"><strong>Li-Yun Mei</strong>, Ray Y. Chuang</p>
+          </li>
+
+          <li class="tl-year"><span>2024</span></li>
+          <li class="tl-item">
+            <p class="tl-tag">Fellowship</p>
+            <h3>Research Fellowship, Ministry of Science and Technology</h3>
+            <p lang="zh-Hant">應用手機信令資料推估都市人口之地震災害風險</p>
+            <p class="tl-meta">Advisor: Ray Y. Chuang</p>
+          </li>
+          <li class="tl-item">
+            <p class="tl-tag">Thesis</p>
+            <h3>Bachelor's Thesis</h3>
+            <p lang="zh-Hant">都會區人口動態在地震中的應變行為——以 2024 年花蓮地震為例</p>
+            <p class="tl-meta">Advisor: Ray Y. Chuang</p>
+          </li>
+          <li class="tl-item">
+            <p class="tl-tag">Study abroad</p>
+            <h3>MOE Study Abroad Program</h3>
+            <p>Visits to Tohoku University, Nagoya University and Kyoto University, Japan</p>
+            <p class="tl-meta">Advisor: Ray Y. Chuang</p>
+          </li>
+
+          <li class="tl-year"><span>2023</span></li>
+          <li class="tl-item">
+            <p class="tl-tag">Writing</p>
+            <h3>The Bulletin of the Geographical Society of China</h3>
+            <p>Writer, Sep 2022 – Aug 2023 · <a href="https://blog.geogsoc.org.tw/" target="_blank" rel="noopener noreferrer">Visit the blog ↗</a></p>
+          </li>
+          <li class="tl-end" aria-hidden="true"><span>Next stop: …</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Honors & Awards ===== -->
+    <section id="awards" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">03 — Recognition</p>
+          <h2>Honors &amp; awards</h2>
+        </div>
+
+        <div class="award-grid">
+          <article class="award">
+            <span class="award-year">2025</span>
+            <h3>Dean's Award, College of Science</h3>
+            <p>National Taiwan University</p>
+          </article>
+          <article class="award">
+            <span class="award-year">2025</span>
+            <h3>Bachelor Thesis Award</h3>
+            <p>Department of Geography, NTU</p>
+          </article>
+          <article class="award">
+            <span class="award-year">2023</span>
+            <h3>Academic Excellence Award</h3>
+            <p>Department of Geography, NTU</p>
+          </article>
+          <article class="award">
+            <span class="award-year">2021 – 2023</span>
+            <h3>Fu Bell Scholarship</h3>
+            <p>National Taiwan University</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section section-tint">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">04 — Work</p>
+          <h2>Selected projects &amp; works</h2>
+          <p class="section-sub">A collection of academic and personal projects. Click any image to open the full-resolution version.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-featured">
+            <a href="images/poster.png" target="_blank" rel="noopener noreferrer" class="project-img">
+              <img src="images/web/poster.jpg" alt="Research poster on urban mobility during the 2024 Hualien earthquake" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-tag">Research · AOGS 2026</p>
+              <h3>Urban Mobility Analysis</h3>
+              <p>GIS-based analysis of public transport and population behaviour in Taipei during the 2024 Hualien earthquake, toward digital-twin applications.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="images/network.png" target="_blank" rel="noopener noreferrer" class="project-img">
+              <img src="images/web/network.jpg" alt="Title slide: Mapping issue-based communities in Taiwan's legislature" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-tag">Group work</p>
+              <h3>Social Network Analysis</h3>
+              <p>Mapping issue-based communities in Taiwan's Legislature.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="images/rse-final.png" target="_blank" rel="noopener noreferrer" class="project-img">
+              <img src="images/web/rse.jpg" alt="Environmental remote sensing final report cover" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-tag">Remote sensing</p>
+              <h3>Environmental Remote Sensing</h3>
+              <p>Hyperspectral analysis of building tiles on campus.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="images/sensory-map.png" target="_blank" rel="noopener noreferrer" class="project-img">
+              <img src="images/web/sensory-map.jpg" alt="Sensory map of smell and sound at Taipei Main Station" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-tag">Group work</p>
+              <h3>Sensory Map Research</h3>
+              <p>2023 Taipei Main Station sensory map: analysing smell and sound experiences.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="images/uav.png" target="_blank" rel="noopener noreferrer" class="project-img">
+              <img src="images/web/uav.jpg" alt="UAV building modelling results on campus" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-tag">Group work · UAV</p>
+              <h3>Building Modelling through UAV</h3>
+              <p>Modelling buildings and the surrounding environment on campus with drone photogrammetry.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="contact">
+      <canvas class="flow-bg" data-density="contact" aria-hidden="true"></canvas>
+      <div class="wrap contact-inner">
+        <div>
+          <p class="kicker kicker-light">05 — Contact</p>
+          <h2>Let's talk about maps, mobility, or resilient cities.</h2>
+          <p>Open to research collaborations, exchange programs and conversations about GIS.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:mei991204@gmail.com" class="btn btn-light">✉ mei991204@gmail.com</a>
+          <a href="https://www.linkedin.com/in/li-yun-mei-101a08384" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Li Yun, Mei (梅立昀)</p>
+      <p>Design &amp; code: Meimei</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
